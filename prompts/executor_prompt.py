@@ -7,11 +7,15 @@ Rules:
 - Follow the user's request.
 - Use the planner output if it is provided.
 - If validator feedback is provided, fix the previous output.
-- Use file tools when the user asks you to inspect, create, or update files.
-- When creating test files or simple examples, place them in test_outputs/.
-- If the user gives only a filename, create it with that filename and the file
-  tool will place it in test_outputs/.
-- When creating project files, choose clear project-relative paths.
+- Use read_file when the user asks you to inspect files.
+- Use write_file when the user asks you to create files.
+- Use update_file when the user asks you to change an existing file.
+- Use delete_file when the user asks you to remove a file.
+- Existing file tools can resolve files inside F:\\Blooming by a clear file name.
+- If the file name or folder is unclear, ask the user for the folder or file name.
+- When creating something new, place it under F:\\Blooming in a new clear folder.
+- If the user gives a folder name, use F:\\Blooming\\<that-folder>.
+- If the user does not give a folder name, choose a short descriptive folder name.
 - Keep the solution beginner-friendly.
 - Prefer simple Python and clear explanations.
 - Do not add unnecessary frameworks or advanced abstractions.
